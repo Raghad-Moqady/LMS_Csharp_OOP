@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\bin\Debug\net9.0\LMS_Task.exe
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\bin\Debug\net9.0\LMS_Task.deps.json
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\bin\Debug\net9.0\LMS_Task.runtimeconfig.json
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\bin\Debug\net9.0\LMS_Task.dll
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\bin\Debug\net9.0\LMS_Task.pdb
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\LMS_Task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\LMS_Task.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\LMS_Task.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\LMS_Task.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\LMS_Task.dll
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\refint\LMS_Task.dll
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\LMS_Task.pdb
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\LMS_Task.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\OOP\LMS_Task\LMS_Task\obj\Debug\net9.0\ref\LMS_Task.dll
